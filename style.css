@@ -632,7 +632,7 @@ footer {
 }
 
 /* Responsive Media Query code for max-width: 576px */
-@media screen and (max-width: 576px) {
+@media screen and (max-width: 776px) {
     .section_title {
         padding: 50px 0;
     }
@@ -694,4 +694,5 @@ footer {
     .section_container .services_items img {
         max-width: 80%;
     }
+
 }
